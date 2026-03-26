@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Chatbot</title>
+</head>
+<body>
+
+<script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script>
+<script>
+  window.botpressWebChat.init({
+    botId: "DÁN_BOT_ID_VÀO_ĐÂY",
+    clientId: "DÁN_CLIENT_ID_VÀO_ĐÂY"
+  });
+</script>
+
+</body>
+</html>
